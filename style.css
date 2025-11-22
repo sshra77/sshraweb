@@ -1,0 +1,101 @@
+body {
+    font-family: 'Victor mono', victor monospace; 
+    margin: 0;
+    padding: 25px ;
+    background-color: #dda5a5;
+    color: #ffffff
+}
+
+.main-header {
+    text-align: center;
+    background-image: url('assets/kokwet.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 4em 1em;
+    border-bottom: #ffffff;
+    color:#5f5656
+
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.main-header p {
+    margin-top: 0.5em;
+    font-size: 1.2em;
+}
+
+table {
+    background-color: #5c3333;
+    border-collapse: collapse;
+    width: 100%;
+    border-color: #dda5a5;
+    border-radius: 30PX;
+}
+
+.about {
+    text-align: center;
+    padding: 2em 1em;
+    background-color: #ffffff;
+    margin-bottom: 2em;
+}
+
+table.img:hover {
+    transform: scale(1.1);
+    border-radius: 30px;
+}
+
+.imgfood {
+    border-radius: 10px;
+}
+
+
+
+.btn-beli {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #ffdede;
+    border-radius: 20px;
+    transition: background-color 0.3s ease;
+    color: #5c3333;
+}
+
+footer {
+    background-image: url('assets/kokwet.jpg');
+    
+}
+
+.wa-link {
+    text-decoration: none;
+    color: #b30000;
+}
+
+.ig-link {
+    text-decoration: none;
+    color: #b30000;
+}
+
+.hubungi {
+    color: #7c5757;
+    
+}
+
+.waig {
+    color: #5c3333;
+}
+
+.atkasan {
+    color:#4e3232;
+   
+}
+.fotokasan {
+    width: 100%;
+    max-width: 300px;
+    margin-top: 1em;
+    border: #ffffff;
+    border-radius: 50px;
+    padding: 5px;
+
+}
